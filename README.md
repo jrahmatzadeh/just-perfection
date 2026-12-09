@@ -91,13 +91,13 @@ This extension allows you to do the following:
 
 | GNOME Shell Version | End Of Support | Status             | Last Version  |
 | ------------------- | -------------- | ------------------ | ------------- |
-| 51                  | July 2027      | Supported          | 37            |
-| 50                  | July 2029      | Supported          | 37            |
-| 49                  | July 2026      | Supported          | 37            |
-| 48                  | July 2026      | Supported          | 37            |
-| 47                  | July 2026      | Supported          | 37            |
-| 46                  | July 2028      | Supported          | 37            |
-| 45                  | July 2026      | Supported          | 37            |
+| 51                  | July 2027      | Supported          | 38            |
+| 50                  | July 2029      | Supported          | 38            |
+| 49                  | July 2026      | Supported          | 38            |
+| 48                  | July 2026      | Supported          | 38            |
+| 47                  | July 2026      | Supported          | 38            |
+| 46                  | July 2028      | Supported          | 38            |
+| 45                  | July 2026      | Supported          | 38            |
 | 44                  | July 2024      | EOS                | 26            |
 | 43                  | July 2023      | EOS                | 26            |
 | 42                  | July 2026      | EOS                | 26            |

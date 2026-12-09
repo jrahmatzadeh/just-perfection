@@ -7,6 +7,8 @@ We go to the next version after each release on the
 
 ## [Unreleased]
 
+## [38.0] - 2026-12-09
+
 ### Fixed
 
 - Search entry visibility logic to improve compatibility with other extensions.
